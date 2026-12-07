@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1136,
+  "structure": "umbrella",
+  "slug": "kitchenrenovationnorthbrisbane-109",
+  "project": "kitchen-renovations-north-brisbane-glossary-8c6bd3cd99c5d7220e9",
+  "parent_t1_ref": "kitchenrenovationnorthbrisbane-154",
+  "node_role": "feeder",
+  "money_target": "kitchenrenovationnorthbrisbane.com.au",
+  "primary_kw": "kitchen renovations north brisbane glossary",
+  "intended_url": "https://sites-e470-2.web.app/kitchen-renovations-north-brisbane-glossary-8c6bd3cd99c5d7220e9/",
+  "tier": "T2",
+  "writeback_nonce": "5270b17ff287e95d",
+  "links": [
+    {
+      "target_url": "https://aumedia.neocities.org/kitchen-renovations-north-brisbane-planning-guide-200ae1081567b/",
+      "anchor": "https://aumedia.neocities.org/kitchen-renovations-north-brisbane-planning-guide-200ae1081567b/",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "url"
+    }
+  ]
+}
